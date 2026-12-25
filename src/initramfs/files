@@ -1,0 +1,12 @@
+dir /bin 0755 0 0
+dir /dev 0755 0 0
+dir /proc 0755 0 0
+dir /sys 0755 0 0
+dir /newroot 0755 0 0
+nod /dev/console 0600 0 0 c 5 1
+file /bin/busybox ${BUSYBOX} 0755 0 0
+slink /bin/sh busybox 0777 0 0
+slink /bin/mount busybox 0777 0 0
+slink /bin/sleep busybox 0777 0 0
+slink /bin/switch_root busybox 0777 0 0
+file /init ${SRC}/initramfs/init 0755 0 0
