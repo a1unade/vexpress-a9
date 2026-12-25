@@ -1,0 +1,4 @@
+#!/bin/sh
+hostname vexpress-a9
+echo "[rootfs] /etc/init.d/rcS started by PID $PPID"
+grep ' / ' /proc/mounts

@@ -1,0 +1,4 @@
+::sysinit:/etc/init.d/rcS
+ttyAMA0::respawn:-/bin/sh
+::shutdown:/bin/sync
+::shutdown:/bin/mount -o remount,ro /
